@@ -1,0 +1,1 @@
+import{g as e,p as t,r as n}from"./index-EymxGa4i.js";var r=e();function i({children:e,className:i,hover:a=!0,delay:o=0}){return(0,r.jsx)(t.div,{initial:{opacity:0,y:20},whileInView:{opacity:1,y:0},viewport:{once:!0},transition:{duration:.4,delay:o},className:n(`rounded-2xl border border-border bg-surface-light p-6`,a&&`card-hover`,i),children:e})}export{i as t};
